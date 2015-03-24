@@ -1,15 +1,26 @@
+## Contents
+
+* [Execution Modes](#execution-modes)
+  * [CLI Request](#cli-request)
+    * [Creating a Config File](#creating-a-config-file)
+    * [Changing Config Values](#changing-config-values)
+
 ## Execution Modes
 PHP N2f has different two major ways of being used:
 
 * CLI (Command Line Interface) Request
 * Web Request
 
-We have provided a file to get you started with using N2f without having to learn the intricacies the system provides for configuration and execution.  That file, ```N2f.php```, is called automatically by the ```n2f-cli``` files for CLI requests, and can be easily configured for use within a web request.
+We have provided a file to get you started with using N2f without having to learn the intricacies the system provides for configuration and execution.  That file, `N2f.php`, is called automatically by the `n2f-cli` files for CLI requests, and can be easily configured for use within a web request.
 
 ### CLI Request
 When initiating execution of N2f through the command line, you will need to be sure you have PHP installed on your Operating System (which is outside of the scope of this document).  Provided you have setup PHP to run, starting execution of N2f from the command line is simple:
 
-    > n2f-cli
+```
+> n2f-cli
+```
+
+#### Creating a Config File
 
 The first thing you'll need to do with your installation is create your config file:
 
@@ -45,5 +56,28 @@ Now you will see a new file called `N2f\Includes\N2f.cfg` which will look simila
     "extensions": [
         "SampleExtension"
     ]
+}
+```
+
+#### Changing Config Values
+To change the value(s) of the core config file, simply call `n2f-cli config` with the parameters you need to change from within the `N2f.cfg` file.  For example, changing the charset above to be 'utf-8' is as simple as the following command:
+
+```
+> n2f-cli config -charset utf-8
+
+You are requesting to configure your installation.  Bully on you!
+
+System charset successfuly set.
+
+Configuration file has been successfully saved.
+```
+
+This results in the `N2f.cfg` file being updated accordingly:
+
+```json
+{
+    ...
+    "charset": "utf-8",
+    ...
 }
 ```
