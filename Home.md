@@ -1,2 +1,2 @@
-# Documentation
+## Documentation
 * [[PHP|PHP-Home]]
