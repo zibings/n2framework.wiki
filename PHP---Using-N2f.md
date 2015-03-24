@@ -20,6 +20,8 @@ When initiating execution of N2f through the command line, you will need to be s
 > n2f-cli
 ```
 
+A fresh installation of N2f won't do much if you enter this command, but you can add new functionality by following our [[extension tutorial|PHP-FirstExtension]].
+
 #### Creating a Config File
 
 The first thing you'll need to do with your installation is create your config file:
