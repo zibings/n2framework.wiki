@@ -1,5 +1,3 @@
-# PHP Documentation
-
 ## Execution Modes
 PHP N2f has different two major ways of being used:
 
