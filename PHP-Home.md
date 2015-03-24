@@ -1,5 +1,3 @@
-# PHP Documentation
-
 ## Quick Start Guides
 * [[Using N2f|PHP-UsingN2f]]
 * [[Your First Extension|PHP-FirstExtension]]
