@@ -6,6 +6,7 @@
     * [Changing Config Values](#changing-config-values)
     * [Other CLI Notes](#other-cli-notes)
   * [Web Requests](#web-requests)
+    * [Web Caveats](#web-caveats)
 
 ## Execution Modes
 PHP N2f has different two major ways of being used:
