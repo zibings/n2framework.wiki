@@ -41,7 +41,7 @@ And the receiver class inside `TheExtension.ext.php` might start off looking lik
 ```
 
 ### Creating An Extension
-This may seem like a lot, so instead of making you remember all of this right out of the gate we've built some utility to help you get started.  As such, the shortest way to get started is to load up your root directory in your CLI program of choice, and enter the following command and answer the questions provided:
+This may seem like a lot, so instead of making you remember all of this right out of the gate we've built a utility to help you get started.  As such, the shortest way to get started is to load up your root directory in your CLI program of choice, and enter the following command and answer the questions provided:
 
 ```
 > n2f-cli extension -create MyExtension -enable
