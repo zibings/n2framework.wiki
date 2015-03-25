@@ -22,7 +22,7 @@ When initiating execution of N2f through the command line, you will need to be s
 > n2f-cli
 ```
 
-A fresh installation of N2f won't do much if you enter this command, but you can add new functionality by following our [[extension tutorial|PHP---Your-First-Extension]].
+A fresh installation of N2f won't do much if you enter this command, but you can add new functionality by following our [[extension tutorial|PHP-Your-First-Extension]].
 
 #### Creating a Config File
 
@@ -90,7 +90,7 @@ This results in the `N2f.cfg` file being updated accordingly:
 We have done our best to give a good example of using the system from within both Windows and Linux environments.  Included with core installation are `n2f-cli.bat` and `n2f-cli` files, which call the `N2f.php` file in the root.  You are welcome to make your own invocation file(s), but these will take care of most uses of the CLI invocation of N2f.
 
 ### Web Requests
-Initiation execution of N2f through a web request is even easier than CLI.  Included in the core is an index.php file which calls the `N2f.php` file to begin execution.  When the page is visited through a web browser, not much will happen with a base installation, but you can follow our [[extension tutorial|PHP---Your-First-Extension]] to see how to add functionality.
+Initiation execution of N2f through a web request is even easier than CLI.  Included in the core is an index.php file which calls the `N2f.php` file to begin execution.  When the page is visited through a web browser, not much will happen with a base installation, but you can follow our [[extension tutorial|PHP-Your-First-Extension]] to see how to add functionality.
 
 #### Web Caveats
 In order for web requests (JSON or regular HTTP) to work, you will still need to generate the `N2f.cfg` file.  You should use a CLI request (as described [above](#create-a-config-file)) to generate one.
