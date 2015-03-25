@@ -9,7 +9,7 @@
     * [Web Caveats](#web-caveats)
 
 ## Execution Modes
-PHP N2f has different two major ways of being used:
+PHP N2f has two different major ways of being used:
 
 * CLI (Command Line Interface) Request
 * Web Request
