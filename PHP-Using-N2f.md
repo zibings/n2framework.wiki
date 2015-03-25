@@ -32,7 +32,7 @@ Running N2f from CLI will require that you have created a config file.  Thankful
 ```
 > n2f-cli config
     
-You are requesting to configure your installation.  Bully on you!
+You are requesting to configure your installation.  Bully for you!
 
 Answer the following prompts to create/update your instance configuration.
 
