@@ -4,6 +4,6 @@
 * [[Chains & Nodes|PHP-Chains-And-Nodes]]
 
 ## Documentation
-* [[System Structure|PHP-SystemStructure]]
+* [[System Structure|PHP-System-Structure]]
 * [[Dispatch Types|PHP-Dispatches]]
 * [[Helpers|PHP-Helpers]]
