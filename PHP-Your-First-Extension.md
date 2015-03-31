@@ -1,3 +1,5 @@
+[[Back|PHP-Home]]
+
 ## Contents
 
 * [What Is An Extension](#what-is-an-extension)
