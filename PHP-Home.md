@@ -1,3 +1,5 @@
+[[Home]]
+
 ## Quick Start Guides
 * [[Using N2f|PHP-Using-N2f]]
 * [[Your First Extension|PHP-Your-First-Extension]]
@@ -5,5 +7,15 @@
 
 ## Documentation
 * [[Folder Structure|PHP-Folder-Structure]]
-* [[Dispatch Types|PHP-Dispatches]]
+* [[Advanced Dispatches|PHP-Advanced-Dispatches]]
+* [[Advanced Nodes|PHP-Advanced-Nodes]]
+* [[Dispatch Types|PHP-Dispatch-Types]]
 * [[Helpers|PHP-Helpers]]
+  * [[ChainHelper|PHP-ChainHelper]]
+  * [[ConsoleHelper|PHP-ConsoleHelper]]
+  * [[FileHelper|PHP-FileHelper]]
+  * [[JsonHelper|PHP-JsonHelper]]
+  * [[ParameterHelper|PHP-ParameterHelper]]
+  * [[RequestHelper|PHP-RequestHelper]]
+  * [[ReturnHelper|PHP-ReturnHelper]]
+  * [[VersionHelper|PHP-VersionHelper]]
