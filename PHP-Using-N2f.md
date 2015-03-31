@@ -1,3 +1,5 @@
+[[Back|PHP-Home]]
+
 ## Contents
 
 * [Execution Modes](#execution-modes)
