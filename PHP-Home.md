@@ -8,8 +8,6 @@
 ## Documentation
 * [[Folder Structure|PHP-Folder-Structure]]
 * [[Advanced Dispatches|PHP-Advanced-Dispatches]]
-* [[Advanced Nodes|PHP-Advanced-Nodes]]
-* [[Dispatch Types|PHP-Dispatch-Types]]
 * [[Helpers|PHP-Helpers]]
   * [[ChainHelper|PHP-ChainHelper]]
   * [[ConsoleHelper|PHP-ConsoleHelper]]
