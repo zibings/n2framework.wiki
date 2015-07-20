@@ -52,7 +52,7 @@ if (!$Fh->FolderExists("~/inc/")) {
 There are two methods available for loading files.  One will simply load the file as if you were doing a `require()` or `include()` call, while the other will retrieve a file's contents.
 
 ```php
-// Load the file, similar to require/include but with relative path translation
+// Load the file, similar to require but with relative path translation
 $Fh->Load("~/inc/myfile.php");
 
 // Get the file contents, similar to file_get_contents but with relative path translation
