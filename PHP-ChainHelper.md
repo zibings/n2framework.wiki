@@ -42,7 +42,7 @@ A `ChainHelper` can be used as an event by supplying `true` to the first paramet
 
 ```php
 // Create chain
-$Chain = new \N2f\ChainHelper();
+$Chain = new \N2f\ChainHelper(true);
 
 // Add a pair of nodes for this chain
 $Chain->LinkNode(new MyFirstNode());
