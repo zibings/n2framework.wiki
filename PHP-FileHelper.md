@@ -49,7 +49,7 @@ if (!$Fh->FolderExists("~/inc/")) {
 ```
 
 ### Loading Files
-There are two methods available for loading files.  One will simply load the file as if you were doing a `require()` or `include()` call, while the other will retrieve a file's contents.
+There are two methods available for loading files.  One will simply load the file as if you were doing a `require()` call, while the other will retrieve a file's contents.
 
 ```php
 // Load the file, similar to require but with relative path translation
