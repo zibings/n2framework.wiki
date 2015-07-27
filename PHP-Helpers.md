@@ -18,4 +18,3 @@ The following helpers are currently available:
 * [[ParameterHelper|PHP-ParameterHelper]]
 * [[RequestHelper|PHP-RequestHelper]]
 * [[ReturnHelper|PHP-ReturnHelper]]
-* [[VersionHelper|PHP-VersionHelper]]
