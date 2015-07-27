@@ -13,7 +13,7 @@ The `RequestHelper` class is available to pull information from the typical inpu
 ### Code Docs
 Automatically generated documentation for `RequestHelper` is available here:
 
-http://n2framework.com/phpDoc/v2.0.1/classes/N2f.ParameterHelper.html
+http://n2framework.com/phpDoc/v2.0.1/classes/N2f.RequestHelper.html
 
 ### Input Types
 The following types are currently available for the `GetInput()` method:
