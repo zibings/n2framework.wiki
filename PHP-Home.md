@@ -1,4 +1,4 @@
-[[Home]]
+[[Documentation|Home]]
 
 ## Quick Start Guides
 * [[Using N2f|PHP-Using-N2f]]
