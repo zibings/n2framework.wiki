@@ -8,7 +8,6 @@
 
 ## Documentation
 * [[Folder Structure|PHP-Folder-Structure]]
-* [[Advanced Dispatches|PHP-Advanced-Dispatches]]
 * [[Dispatch Types|PHP-Dispatch-Types]]
   * [[CliDispatch|PHP-CliDispatch]]
   * [[ConfigDispatch|PHP-ConfigDispatch]]
@@ -19,6 +18,7 @@
   * [[LogOutputDispatch|PHP-LogOutputDispatch]]
   * [[ShutdownDispatch|PHP-ShutdownDispatch]]
   * [[WebDispatch|PHP-WebDispatch]]
+* [[Advanced Dispatches|PHP-Advanced-Dispatches]]
 * [[Helpers|PHP-Helpers]]
   * [[ChainHelper|PHP-ChainHelper]]
   * [[ConsoleHelper|PHP-ConsoleHelper]]
