@@ -1,4 +1,4 @@
-[[Back|PHP-Home]]
+[[Home|PHP-Home]]
 
 ## Contents
 
