@@ -27,5 +27,4 @@
   * [[ParameterHelper|PHP-ParameterHelper]]
   * [[RequestHelper|PHP-RequestHelper]]
   * [[ReturnHelper|PHP-ReturnHelper]]
-  * [[VersionHelper|PHP-VersionHelper]]
 * [[The N2f Class|PHP-N2f-Class]]
